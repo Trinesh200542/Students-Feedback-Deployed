@@ -1,0 +1,155 @@
+.change-password-container {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+
+  background: linear-gradient(
+    135deg,
+    var(--bg-primary),
+    var(--bg-secondary),
+    var(--accent-dark)
+  );
+}
+
+.glass-card {
+position: relative;
+z-index: 2;
+
+width: 900px;
+max-width: 95vw;
+max-height: 500px;
+
+display: flex;
+
+overflow: hidden;
+
+background: var(--glass-bg);
+backdrop-filter: blur(20px);
+
+border: 1px solid var(--glass-border);
+border-radius: var(--radius-lg);
+
+box-shadow:
+0 25px 45px rgba(0, 0, 0, 0.25);
+}
+
+
+.form-header {
+  margin-bottom: 26px;
+}
+
+.form-header h2 {
+  color: var(--text-primary);
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.form-header p {
+  color: var(--text-secondary);
+}
+
+.panel-icon {
+  width: 80px;
+  height: 80px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-bottom: 24px;
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  font-size: 2rem;
+
+  background-image: linear-gradient(
+    135deg,
+    #d645aa,
+    #60a5fa
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  background-clip: text;
+}
+
+.security-tips {
+  margin-top: 38px;
+}
+
+.security-tips h3 {
+  color: white;
+  margin-bottom: 16px;
+}
+
+.security-tips ul {
+  list-style: none;
+  padding: 0;
+}
+
+.security-tips li {
+  color: var(--text-secondary);
+
+  padding: 10px 0;
+
+  border-bottom: 1px solid
+    rgba(255, 255, 255, 0.08);
+}
+
+.change-password-btn {
+  width: 100%;
+
+  margin-top: 12px;
+
+  padding: 15px;
+
+  border: none;
+  border-radius: var(--radius-md);
+
+  background: linear-gradient(
+    135deg,
+    #d645aa,
+    #2563eb
+  );
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.change-password-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 25px rgba(37, 99, 235, 0.4);
+}
+
+.change-password-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.password-toggle svg {
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .security-tips {
+    margin-top: 24px;
+  }
+
+  .form-header {
+    margin-bottom: 20px;
+  }
+}

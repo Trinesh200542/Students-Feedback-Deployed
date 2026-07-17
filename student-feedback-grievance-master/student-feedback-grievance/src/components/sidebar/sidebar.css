@@ -1,0 +1,275 @@
+/* =========================
+   SIDEBAR CONTAINER
+========================= */
+
+.sidebar {
+  height: 100vh;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  transition: width 0.25s ease;
+  overflow-y: auto;
+  overflow-x: hidden;
+  position: relative;
+
+  z-index: 100;
+}
+
+.sidebar.open {
+  width: 250px;
+}
+
+.sidebar.collapsed {
+  width: 72px;
+}
+
+/* Scrollbar */
+
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 10px;
+}
+
+/* =========================
+   PROFILE SECTION
+========================= */
+
+.sidebar__profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  min-height: 72px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.sidebar.collapsed .sidebar__profile {
+  justify-content: center;
+  padding: 16px 0;
+}
+
+.sidebar__avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: default;
+}
+
+.sidebar__profile-info h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.sidebar__profile-info span {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.sidebar__nav {
+  padding: 8px;
+}
+
+.sidebar__section {
+  margin-bottom: 16px;
+}
+
+.sidebar__section-title {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b7280;
+  font-weight: 700;
+  padding: 8px 12px;
+  margin-bottom: 4px;
+}
+
+/* =========================
+   MENU ITEMS
+========================= */
+
+.sidebar__item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 11px 14px;
+  border-radius: 10px;
+
+  color: #374151;
+  text-decoration: none;
+
+  transition: all 0.2s ease;
+  margin-bottom: 2px;
+}
+
+.sidebar__item:hover {
+  background: #f3f4f6;
+  color: #2563eb;
+}
+
+.sidebar__item.active {
+  background: #dbeafe;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.sidebar__icon {
+  font-size: 18px;
+  min-width: 20px;
+}
+
+.sidebar__item span {
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+/* =========================
+   COLLAPSED MODE
+========================= */
+
+.sidebar__collapsed-group {
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  height: 52px;
+
+  border-radius: 10px;
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+}
+
+.sidebar__collapsed-group:hover {
+  background: #f3f4f6;
+  color: #2563eb;
+}
+
+.sidebar.collapsed .sidebar__icon {
+  font-size: 20px;
+}
+
+/* =========================
+   POPUP MENU
+========================= */
+
+.sidebar__popup {
+  position: fixed;
+
+  left: 72px;
+  top: 0;
+
+  min-width: 240px;
+  margin-left: 8px;
+
+  background: white;
+  border-radius: 12px;
+
+  box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.12);
+
+  padding: 10px;
+
+  opacity: 0;
+  visibility: hidden;
+
+  transform: translateX(-8px);
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease,
+    visibility 0.2s ease;
+
+  z-index: 1000;
+}
+
+.sidebar__collapsed-group:hover .sidebar__popup {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+
+  display:block;
+}
+
+.sidebar__popup-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #6b7280;
+
+  padding: 8px 12px;
+  margin-bottom: 6px;
+
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.sidebar__popup-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 10px 12px;
+  border-radius: 8px;
+
+  color: #374151;
+  text-decoration: none;
+
+  transition: all 0.2s ease;
+}
+
+.sidebar__popup-item:hover {
+  background: #f3f4f6;
+  color: #2563eb;
+}
+
+.sidebar__popup-item.active {
+  background: #dbeafe;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.sidebar__popup-item svg {
+  font-size: 16px;
+}
+
+/* =========================
+   ACTIVE COLLAPSED ICON
+========================= */
+
+.sidebar__collapsed-group:has(.sidebar__popup-item.active) {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .sidebar.open {
+    width: 220px;
+  }
+
+  .sidebar__popup {
+    left: 70px;
+    min-width: 220px;
+  }
+}

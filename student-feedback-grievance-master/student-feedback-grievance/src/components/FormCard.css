@@ -1,0 +1,214 @@
+/* .form-card {
+  background: rgba(44, 62, 80, 0.85);
+  border-radius: 18px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.13);
+  padding: 2rem 1.5rem 1.5rem 1.5rem;
+  min-width: 320px;
+  max-width: 370px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.1rem;
+}
+.form-card h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.form-card p {
+  font-size: 1.2rem;
+  color: #e0d7f7;
+  line-height: 1.5;
+  margin-bottom: 1.2rem;
+}
+.form-card button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.feedback-btn {
+  background: #8e44ad;
+  color: #fff;
+}
+.feedback-btn:hover {
+  background: #6c3483;
+}
+.grievance-btn {
+  background: #8e44ad;
+  color: #fff;
+}
+.grievance-btn:hover {
+  background: #6c3483;
+}
+.form-card i {
+  font-size: 1.2rem;
+}
+@media (max-width: 500px) {
+  .form-card { min-width: 90vw; max-width: 98vw; }
+}  */
+
+.form-card {
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 28px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  border-radius: 24px;
+
+  transition: all 0.3s ease;
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.form-card::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(
+    135deg,
+    rgba(214, 69, 170, 0.08),
+    rgba(96, 165, 250, 0.05)
+  );
+
+  opacity: 0;
+
+  transition: opacity 0.3s ease;
+
+  pointer-events: none;
+}
+
+.form-card:hover {
+  border-color: rgba(255, 255, 255, 0.2);
+
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.form-card:hover::before {
+  opacity: 1;
+}
+
+/* .form-icon {
+  width: 56px;
+  height: 56px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 20px;
+
+  border-radius: 16px;
+
+  background: rgba(255,255,255,0.06);
+
+  font-size: 1.5rem;
+
+  background-image: linear-gradient(
+    135deg,
+    #d645aa,
+    #60a5fa
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+} */
+
+.form-card h3 {
+  color: var(--text-primary);
+
+  font-size: 1.25rem;
+  font-weight: 700;
+
+  line-height: 1.5;
+
+  margin-bottom: 14px;
+}
+
+.form-card p {
+  flex: 1;
+
+  color: var(--text-secondary);
+
+  line-height: 1.8;
+
+  font-size: 0.95rem;
+
+  margin-bottom: 24px;
+}
+
+.feedback-btn {
+  width: 100%;
+  padding: 14px 18px;
+
+  border-radius: 14px;
+  border: none;
+
+  font-weight: 600;
+  font-size: 0.95rem;
+
+    background: linear-gradient(
+    135deg,
+    #d645aa,
+    #4096ff
+  );
+  color: white;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+}
+.grievance-btn {
+  width: 100%;
+  padding: 14px 18px;
+
+  border-radius: 14px;
+  border: none;
+
+  font-weight: 600;
+  font-size: 0.95rem;
+
+  background: linear-gradient(
+    225deg,
+    #d645aa,
+    #4096ff
+  );
+  color: white;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.feedback-btn:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 10px 25px rgba(235, 67, 179, 0.25); 
+}
+
+.grievance-btn:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 10px 25px rgba(235, 67, 179, 0.25);
+}

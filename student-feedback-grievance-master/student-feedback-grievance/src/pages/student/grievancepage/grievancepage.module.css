@@ -1,0 +1,263 @@
+.input{
+    width:100%;
+    background:rgba(255, 245, 245, 0.9);
+    color:#1f2937;
+    border:none;
+    border-radius:12px;
+    padding:14px 18px;
+    font-size:16px;
+    outline:none;
+    transition:.25s;
+}
+
+.input:focus{
+    box-shadow:0 0 0 3px rgba(59,130,246,.25);
+}
+
+.charCount{
+    text-align:right;
+    margin-top:1px;
+    margin-bottom: 4px;
+    font-size:.85rem;
+    color:rgba(255, 239, 239, 0.75);
+}
+
+/* ---------- Page ---------- */
+
+.page {
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+    font-family: "Inter", sans-serif;
+    color: #fff;
+}
+
+.backgroundImage {
+    position: fixed;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(78,38,90,.88),
+            rgba(62,107,129,.85),
+            rgba(37,99,235,.82)
+        ),
+        url("../../../assests/Red_Building_Cropped.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    filter: blur(5px);
+    transform: scale(1.05);
+
+    z-index: -2;
+}
+
+.pageOverlay{
+    position:fixed;
+    inset:0;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(214,69,170,.12),
+            transparent 35%
+        );
+
+    z-index:-1;
+}
+
+.main{
+    width:min(900px,95%);
+    margin:auto;
+    padding:6rem 0 4rem;
+}
+
+
+/* ---------- Glass Card ---------- */
+
+.card{
+
+    background:rgba(245, 134, 134, 0.14);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(245, 134, 134,.18);
+    border-radius:24px;
+    box-shadow:
+    0 20px 45px rgba(0,0,0,.18);
+    padding:2.5rem;
+}
+
+/* ---------- Heading ---------- */
+
+.title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+
+    font-size:2.2rem;
+    font-weight:700;
+    text-align:center;
+    margin-bottom:.4rem;
+    color:#ffdddd;
+
+    line-height: 1.2;
+}
+
+.subtitle{
+    text-align:center;
+    opacity:.8;
+    margin-bottom:2.5rem;
+    color:#fcdcdc;
+}
+
+/* ---------- Form ---------- */
+
+.form{
+    display:flex;
+    flex-direction:column;
+    gap:2rem;
+}
+
+/* ---------- Section ---------- */
+
+.formSection{
+
+    display:flex;
+    flex-direction:column;
+    gap:.8rem;
+    color: rgba(255, 245, 245, 0.9);
+    margin-bottom: .5rem;
+}
+
+.label{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    font-weight: 600;
+    font-size: 1rem;
+    color:#ffdddd;
+
+    margin-bottom: 0.35rem;
+    line-height: 1.2;
+}
+
+.label svg{
+    flex-shrink: 0;
+    font-size: 1rem;
+    vertical-align: middle;
+}
+
+/* ---------- Inputs ---------- */
+
+.select,
+.textarea{
+    width:100%;
+    background:rgba(255, 245, 245, 0.9);
+    color:#1f2937;
+    border:none;
+    border-radius:12px;
+    padding:14px 18px;
+    font-size:16px;
+    outline:none;
+    transition:.25s;
+}
+
+.select:focus,
+.textarea:focus{
+
+    box-shadow:0 0 0 3px rgba(59,130,246,.25);
+}
+
+.textarea{
+    resize:vertical;
+    min-height: 120px;
+}
+
+
+/* ---------- Anounce ---------- */
+
+.anounce{
+
+    background:rgba(16, 61, 185, 0.15);
+    color:#dce3fc;
+    border-radius:14px;
+    padding:18px;
+    text-align:center;
+    font-weight:600;
+}
+
+/* ---------- Error ---------- */
+
+.error{
+
+    background:rgba(185, 16, 16, 0.15);
+    color:#fcdcdc;
+    border-radius:14px;
+    padding:18px;
+    text-align:center;
+    font-weight:600;
+}
+
+/* ---------- Submit ---------- */
+
+.submit{
+    margin-top: 1rem;
+    padding:16px;
+    border:none;
+    border-radius:14px;
+    cursor:pointer;
+    background:
+        linear-gradient(
+            135deg,
+            #ca2525,
+            #f03636
+    );
+    color:white;
+    font-size:1.2rem;
+    font-weight:700;
+    transition:.25s;
+}
+
+.submit:hover{
+    transform:translateY(-3px);
+    box-shadow:0 14px 30px rgba(235, 37, 37, 0.35);
+}
+
+.submit:disabled{
+    opacity:.55;
+    cursor:not-allowed;
+    transform:none;
+}
+
+/* ---------- Loading ---------- */
+
+.center{
+
+    text-align:center;
+    padding:3rem;
+    font-size:1.15rem;
+}
+
+/* ---------- Responsive ---------- */
+
+@media(max-width:768px){
+
+.card{
+    padding:1.5rem;
+}
+
+.title{
+    font-size:1.8rem;
+}
+
+.rating{
+    justify-content:space-between;
+}
+
+.star{
+    font-size:1.7rem;
+}
+}

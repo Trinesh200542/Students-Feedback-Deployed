@@ -1,0 +1,90 @@
+/* .logoutButton {
+  padding: 10px 18px;
+
+  border-radius: var(--radius-md);
+
+  border: 1px solid var(--glass-border);
+
+  background: var(--glass-bg);
+
+  backdrop-filter: blur(12px);
+
+  color: white;
+
+  transition: var(--transition);
+}
+
+.logoutButton:hover {
+  background: linear-gradient(
+    135deg,
+    var(--accent),
+    var(--accent-dark)
+  );
+
+  transform: translateY(-2px);
+} */
+
+.logoutWrapper {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.userName {
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.userRole {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.75rem;
+}
+
+
+.logoutBtn {
+  padding: 12px 18px;
+
+  border-radius: 14px;
+
+  background: rgba(239, 68, 68, 0.434);
+
+  border: 1px solid rgba(252, 165, 165, 0.45);
+
+  backdrop-filter: blur(16px);
+
+  color: #ffffff;
+
+  font-size: 0.95rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  box-shadow:
+    0 8px 25px rgba(239, 68, 68, 0.35);
+}
+
+
+.logoutBtn:hover {
+  background: rgba(239, 68, 68, 0.591);
+
+  border-color: rgba(252, 165, 165, 0.7);
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 12px 32px rgba(239, 68, 68, 0.45);
+}
+
+@media (max-width: 768px) {
+  .userInfo {
+    display: none;
+  }
+}

@@ -1,0 +1,76 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* background: #fff; */
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  margin-bottom: 2rem;
+  z-index: 1000;
+  box-sizing: border-box;
+
+  background: #667eea;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0,05);
+}
+
+.navbar__left {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navbar__hamburger {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 0;
+}
+
+.navbar__hamburger span {
+  display: block;
+  width: 24px;
+  height: 3px;
+  background: #ffffff;
+  border-radius: 2px;
+}
+
+.navbar__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.navbar__right {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.navbar__icon {
+  font-size: 1.3rem;
+  color: #ffffff;
+  margin: 8px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.navbar__icon:hover {
+  color: #f1ea17;
+}
+
+.navbar__signout_icon {
+  font-size: 1.3rem;
+  color: #df4e4e;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.navbar__signout_icon:hover {
+  color: #d92e2e;
+}

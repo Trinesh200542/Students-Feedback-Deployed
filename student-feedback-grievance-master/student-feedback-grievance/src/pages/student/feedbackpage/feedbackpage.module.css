@@ -1,0 +1,367 @@
+/* ---------- Page ---------- */
+
+.page {
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+    font-family: "Inter", sans-serif;
+    color: #fff;
+}
+
+.backgroundImage {
+    position: fixed;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(78,38,90,.88),
+            rgba(62,107,129,.85),
+            rgba(37,99,235,.82)
+        ),
+        url("../../../assests/Red_Building_Cropped.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    filter: blur(5px);
+    transform: scale(1.05);
+
+    z-index: -2;
+}
+
+.pageOverlay{
+    position:fixed;
+    inset:0;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(214,69,170,.12),
+            transparent 35%
+        );
+
+    z-index:-1;
+}
+
+.main{
+    width:min(900px,95%);
+    margin:auto;
+    padding:6rem 0 4rem;
+}
+
+
+/* ---------- Glass Card ---------- */
+
+.card{
+
+    background:rgba(255,255,255,.14);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.18);
+
+    border-radius:24px;
+
+    box-shadow:
+    0 20px 45px rgba(0,0,0,.18);
+
+    padding:2.5rem;
+}
+
+/* ---------- Heading ---------- */
+
+.title{
+
+    font-size:2.2rem;
+
+    font-weight:700;
+
+    text-align:center;
+
+    margin-bottom:.4rem;
+
+    color:white;
+}
+
+.subtitle{
+
+    text-align:center;
+
+    opacity:.8;
+
+    margin-bottom:2rem;
+}
+
+/* ---------- Form ---------- */
+
+.form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1.7rem;
+}
+
+/* ---------- Section ---------- */
+
+.formSection{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:.8rem;
+}
+
+.label{
+
+    font-weight:600;
+
+    font-size:1rem;
+
+    color:white;
+}
+
+/* ---------- Inputs ---------- */
+
+.select,
+.textarea{
+
+    width:100%;
+
+    background:rgba(255,255,255,.9);
+
+    color:#1f2937;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:14px 18px;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.25s;
+}
+
+.select:focus,
+.textarea:focus,
+.pendingSelect:focus{
+
+    box-shadow:0 0 0 3px rgba(59,130,246,.25);
+}
+
+.pendingSelect {
+    width:100%;
+
+    background:rgba(255,255,255,.9);
+
+    color:#1f2937;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:14px 18px;
+    margin-bottom: 15px;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.25s;
+}
+
+.textarea{
+
+    resize:vertical;
+
+    min-height:140px;
+}
+
+/* ---------- Faculty ---------- */
+
+.facultyCard{
+    background:rgba(37,99,235,.15);
+    border-left:5px solid #3b82f6;
+    padding:18px;
+    border-radius:14px;
+    color:white;
+}
+
+.facultyName{
+    font-size:1.1rem;
+    font-weight:700;
+}
+
+.facultyDesignation{
+
+    opacity:.85;
+    margin-top:3px;
+}
+
+/* ---------- Questions ---------- */
+
+.questionCard{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:18px;
+    padding:20px;
+    transition:.25s;
+}
+
+.questionCard:hover{
+    background:rgba(255,255,255,.13);
+    transform:translateY(-2px);
+}
+
+.question{
+    color:white;
+    font-weight:600;
+    margin-bottom:15px;
+    line-height:1.6;
+}
+
+/* ---------- Stars ---------- */
+
+.rating{
+
+    display:flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.star {
+  font-size: 2.2rem;
+  color: #cbd5e1;
+  cursor: pointer;
+  background: none !important;
+  border: none;
+  outline: none;
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.star:hover{
+    color:#FFD700;
+    transform:scale(1.18);
+}
+
+.starActive{
+    color:#FFD700;
+}
+
+.starButton {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+/* ---------- Anounce ---------- */
+
+.anounce{
+
+    background:rgba(16, 61, 185, 0.15);
+    color:#dce3fc;
+    border-radius:14px;
+    padding:18px;
+    text-align:center;
+    font-weight:600;
+}
+
+/* ---------- Error ---------- */
+
+.error{
+
+    background:rgba(185, 16, 16, 0.15);
+    color:#fcdcdc;
+    border-radius:14px;
+    padding:18px;
+    text-align:center;
+    font-weight:600;
+}
+
+/* ---------- Submit ---------- */
+
+.submit{
+    margin-top:10px;
+    padding:16px;
+    border:none;
+    border-radius:14px;
+    cursor:pointer;
+    background:
+        linear-gradient(
+            135deg,
+            #d645aa,
+            #3671f0
+    );
+    color:white;
+    font-size:1rem;
+    font-weight:700;
+    transition:.25s;
+}
+
+.submit:hover{
+    transform:translateY(-3px);
+    box-shadow:0 14px 30px rgba(37,99,235,.35);
+}
+
+.submit:disabled{
+    opacity:.55;
+    cursor:not-allowed;
+    transform:none;
+}
+
+/* ---------- Feedback Given ---------- */
+
+.completed{
+    background:rgba(16,185,129,.15);
+    border:1px solid rgba(16,185,129,.35);
+    color:#dcfce7;
+    border-radius:16px;
+    padding:18px;
+    text-align:center;
+    font-weight:700;
+}
+
+.fbCompletedMsg{
+    padding: 10px;
+}
+
+/* ---------- Loading ---------- */
+
+.center{
+
+    text-align:center;
+    padding:3rem;
+    font-size:1.15rem;
+}
+
+/* ---------- Responsive ---------- */
+
+@media(max-width:768px){
+
+.card{
+    padding:1.5rem;
+}
+
+.title{
+    font-size:1.8rem;
+}
+
+.rating{
+    justify-content:space-between;
+}
+
+.star{
+    font-size:1.7rem;
+}
+}

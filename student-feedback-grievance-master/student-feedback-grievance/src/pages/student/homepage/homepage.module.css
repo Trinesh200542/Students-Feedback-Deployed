@@ -1,0 +1,72 @@
+
+.homepageWrapper {
+  min-height: 100vh;
+
+  font-family: "Inter", sans-serif;
+
+  color: white;
+
+  position: relative;
+
+  overflow-x: hidden;
+}
+
+.mainContent {
+  width: min(1400px, 95%);
+
+  margin: 0 auto;
+
+  padding:
+    2rem
+    0
+    4rem;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 2rem;
+}
+
+.backgroundImage {
+  position: fixed;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(78, 38, 90, 0.88),
+      rgba(62, 107, 129, 0.85),
+      rgba(37, 99, 235, 0.82)
+    ),
+    url('../../../assests/Red_Building.jpg');
+
+  background-size: cover;
+  background-position: center;
+
+  filter: blur(6px);
+  transform: scale(1.05);
+
+  z-index: -2;
+}
+
+.pageOverlay {
+  position: fixed;
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(214, 69, 170, 0.12),
+      transparent 35%
+    );
+
+  z-index: -1;
+}
+
+:global(.header-bar),
+:global(.greeting-section),
+:global(.forms-section),
+:global(.footer-bar) {
+  position: relative;
+  z-index: 1;
+}
