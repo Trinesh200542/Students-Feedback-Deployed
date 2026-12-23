@@ -46,7 +46,7 @@ const Students = () => {
   const fetchStudents = async () => {
     try {
       setLoading(true);
-      const response = await apiFetch("http://localhost:5000/api/students");
+      const response = await apiFetch("http://localhost:5010/api/students");
       if (!response.ok) {
         throw new Error("Failed to fetch students");
       }
@@ -119,7 +119,7 @@ const Students = () => {
       const token = localStorage.getItem("token");
     
       const response = await fetch(
-        `http://localhost:5000/api/students/${editingStudent}`,
+        `http://localhost:5010/api/students/${editingStudent}`,
         {
           method: "PUT",
           headers: {
@@ -156,7 +156,7 @@ const Students = () => {
     if (window.confirm("Are you sure you want to delete this student?")) {
       try {
         const response = await fetch(
-          `http://localhost:5000/api/students/${studentId}`,
+          `http://localhost:5010/api/students/${studentId}`,
           {
             method: "DELETE",
             headers: {
@@ -209,7 +209,7 @@ const Students = () => {
     ) {
       try {
         const response = await fetch(
-          `http://localhost:5000/api/students/program/${bulkDeleteProgram}/semester/${bulkDeleteSemester}`,
+          `http://localhost:5010/api/students/program/${bulkDeleteProgram}/semester/${bulkDeleteSemester}`,
           {
             method: "DELETE",
             headers: {

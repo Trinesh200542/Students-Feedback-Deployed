@@ -115,6 +115,53 @@ const ContactText = styled.span`
   opacity: 0.9;
 `;
 
+const TeamMembersGrid = styled.div`
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+`;
+
+const TeamMember = styled(motion.div)`
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+  }
+`;
+
+const TeamMemberImage = styled.div`
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+`;
+
+const TeamMemberInfo = styled.div`
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+`;
+
+const TeamMemberName = styled.span`
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #ecf0f1;
+`;
+
 const FooterBottom = styled.div`
   text-align: center;
   padding-top: 1rem;
@@ -128,12 +175,12 @@ const FooterBar = () => {
   const contactInfo = [
     {
       icon: <FaEnvelope />,
-      text: "acc@gmail.com",
+      text: "ahodcse@annauniv.edu",
       label: "Email"
     },
     {
       icon: <FaPhone />,
-      text: "+91 1234567890",
+      text: "044 2235 8801/02",
       label: "Phone"
     },
     {
@@ -147,6 +194,27 @@ const FooterBar = () => {
       label: "Working Hours"
     }
   ];
+
+
+  const teamMembers = [
+    {
+      name: "Trinesh G",
+      image: "/members/mem-3.jpg",
+    },
+    {
+      name: "Jones Rozario I J",
+      image: "/members/mem-4.jpg",
+    },
+    {
+      name: "Mohammed Salih",
+      image: "/members/mem-1.jpg",
+    },
+    {
+      name: "Nola Daisy Thomas",
+      image: "/members/mem-2.jpg",
+    },
+  ];
+
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -196,7 +264,7 @@ const FooterBar = () => {
           ))}
         </FooterSection>
 
-        <FooterSection variants={itemVariants}>
+        {/* <FooterSection variants={itemVariants}>
           <FooterTitle>Quick Links</FooterTitle>
           <ContactItem as={motion.a} href="/feedback" variants={itemVariants}>
             Submit Feedback
@@ -207,7 +275,29 @@ const FooterBar = () => {
           <ContactItem as={motion.a} href="/home" variants={itemVariants}>
             About Us
           </ContactItem>
+        </FooterSection> */}
+
+          <FooterSection variants={itemVariants}>
+          <FooterTitle>Team - Version 1</FooterTitle>
+          <TeamMembersGrid>
+            {teamMembers.map((member, index) => (
+              <TeamMember
+                key={index}
+                variants={itemVariants}
+                whileHover={{ y: -5 }}
+                transition={{ type: "spring", stiffness: 300 }}
+              >
+                <TeamMemberImage>
+                  <img src={member.image} alt={member.name} />
+                </TeamMemberImage>
+                <TeamMemberInfo>
+                  <TeamMemberName>{member.name}</TeamMemberName>
+                </TeamMemberInfo>
+              </TeamMember>
+            ))}
+          </TeamMembersGrid>
         </FooterSection>
+
 
         <FooterSection variants={itemVariants}>
           <FooterTitle>Connect With Us</FooterTitle>

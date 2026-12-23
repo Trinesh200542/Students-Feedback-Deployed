@@ -48,14 +48,14 @@ const Dashboard = () => {
       try {
         // Fetch basic stats
         const [feedbacks, feedbackDeadlines, grievanceStats, students, faculties, courses, electives, grievances] = await Promise.all([
-          apiFetch("http://localhost:5000/api/feedback").then((res) => res.json()),
-          apiFetch("http://localhost:5000/api/feedback-deadline/active").then((res) => res.json()),
-          apiFetch("http://localhost:5000/api/grievances/stats/overview").then((res) => res.json()),
-          apiFetch("http://localhost:5000/api/students").then((res) => res.json()),
-          apiFetch("http://localhost:5000/api/faculties").then((res) => res.json()),
-          apiFetch("http://localhost:5000/api/courses").then((res) => res.json()),
-          apiFetch("http://localhost:5000/api/electives").then((res) => res.json()),
-          apiFetch("http://localhost:5000/api/grievances").then((res) => res.json()),
+          apiFetch("http://localhost:5010/api/feedback").then((res) => res.json()),
+          apiFetch("http://localhost:5010/api/feedback-deadline/active").then((res) => res.json()),
+          apiFetch("http://localhost:5010/api/grievances/stats/overview").then((res) => res.json()),
+          apiFetch("http://localhost:5010/api/students").then((res) => res.json()),
+          apiFetch("http://localhost:5010/api/faculties").then((res) => res.json()),
+          apiFetch("http://localhost:5010/api/courses").then((res) => res.json()),
+          apiFetch("http://localhost:5010/api/electives").then((res) => res.json()),
+          apiFetch("http://localhost:5010/api/grievances").then((res) => res.json()),
         ]);
 
         // Fetch top rated faculty
@@ -63,10 +63,10 @@ const Dashboard = () => {
           faculties.map(async (faculty) => {
             try {
               const avgResponse = await apiFetch(
-                `http://localhost:5000/api/feedback/faculty/avg/${faculty._id}`
+                `http://localhost:5010/api/feedback/faculty/avg/${faculty._id}`
               );
               const ratingsResponse = await apiFetch(
-                `http://localhost:5000/api/feedback/faculty/ratings/${faculty._id}`
+                `http://localhost:5010/api/feedback/faculty/ratings/${faculty._id}`
               );
               
               let avgScore = 0;

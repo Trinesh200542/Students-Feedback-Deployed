@@ -104,7 +104,7 @@ const LoginPage = () => {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/auth/login",
+        "http://localhost:5010/api/auth/login",
         {
           method: "POST",
           headers: {
